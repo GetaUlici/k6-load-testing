@@ -1,0 +1,20 @@
+{
+  "name": "k6",
+  "version": "1.0.0",
+  "main": "script.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "test:users:cli": "k6 run --vus 2 --duration 5s script.js",
+    "test": "k6 run script.js",
+    "format": "npx prettier --write ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
+}
